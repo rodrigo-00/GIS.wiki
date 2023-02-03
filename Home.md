@@ -5,21 +5,31 @@ Oh, hi, hello!
 
 ![PLANIALTIMETRICO PNG](https://user-images.githubusercontent.com/112784720/212328099-ce23584c-f2e8-4c22-879b-904604a9023f.png)
 
+Wat I'd ave done differently (WIWDD) = Would've increased te space between contour lines   
+
 -> Caçador municpality's location map 
 
 ![MAPA LOCALIZAÇÃO CAÇADOR PNG](https://user-images.githubusercontent.com/112784720/212327945-29207555-907b-4107-b4c3-267e29157114.png)
+
+WIWDD = Would've drawn teo lines connectin te municipality limits to te map wit te state map, so it would ave somentin like a zoom effect. Would've also make te state map not in a square, but in a circle, to add sometin different on te layout  
 
 -> Caçador municipality's hydrograpy
 
 ![HIDRO PNG](https://user-images.githubusercontent.com/112784720/212327555-2a76785f-0ca3-4c22-ba3a-38afa06c9bd2.png)
 
+WIWDD = Sould've added satellite imaes of terrain
+
 -> Surface and groundwater monitoring wells in a landfill
 
 ![pocosdemonitoramento](https://user-images.githubusercontent.com/112784720/212327317-95e00c2a-9a7e-48e9-b667-a5c08ad266e3.png)
 
+WIWDD = Sould've used a tool on QIS to linearize te drainae network, to not sow te pixels.
+
 -> Landfill location in Caçador municipality
 
 ![localizacao aterro2](https://user-images.githubusercontent.com/112784720/212327090-5fb3b646-de77-4582-8022-940f93be7aaa.png)
+
+WIWDD = same suestion made on te last one. Also, cane te location map to visualzie better were te landfill is on te municipality, because bascially is tje only map on tis project were te location is sown  
 
 -> Vegetated areas in Guatambú municipality / Aug_21
 
