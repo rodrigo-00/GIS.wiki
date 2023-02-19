@@ -2,32 +2,83 @@ Oh, hi, hello!
 ## Welcome to my GIS portfolio!
 
 For better understanding:
+
 WIWDD stands for What I Would've Done Differently
+
 FF stands for fun fact
 
 ->                                    
  ### **1. Management of contaminated sites: a case study from a cemetery** ###
-1. a. Wells registered on the brazilian informational system of underground water
+
+1. a. Location map 
+![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
+
+WIWDD: Increase the grid spacement, so the map would be less polluted without all the coordinates numbers put, mainly on the maps on the left of the map's legend.
+
+1.b ![áreas de inflência](https://user-images.githubusercontent.com/112784720/219955095-9931297b-1dd9-4f21-858f-f3d013deb7e7.png)
+
+WIWDD: Change the compass rose format; Center the grid coordinates.
+
+FF: According to brazilian national environmental counsil, in the environmental impact assessment three areas should be considered: the directly affected, which corresponds to the own area of the enterprise, the directly influenced, which is usually considered as a circulus with a predefined radius - in this case = 200 meters - and the undirectly influenced, considered as the watershed where its installed.
+
+1.c. 
+![hidrologia](https://user-images.githubusercontent.com/112784720/219955098-ebe5885e-223d-419a-bae8-bec7f456dec2.png)
+
+WIWDD: Add coordinates to the map on the right; Change the colour of the watershed's polygon, maybe something like a blue or a green; Add a point in the watershed's exutory.
+
+FF: For this one I had to use some QGIS functions, as 'r.fill.dir' to fill the DEM voids, 'r.watershed' to extract the drainage direction's and the number of cells, 'r.water.outlet' to delimit the watershed, 'r.to.vect' to vectorize the basin, 'r.stream.extract' to extract the streams and the generalize command, with the snake algortihm, to smooth the water courses' drawing.
+
+1.d. 
+![altimetria](https://user-images.githubusercontent.com/112784720/219955093-150ac794-bf0c-4605-b051-1ac060173176.png)
+
+WIWDD: Add coordinates to the map on the right;
+
+FF: Used the countour function, to extract the altitude from the DEM. 
+
+1.e.
+![geologia](https://user-images.githubusercontent.com/112784720/219955097-6c509953-cde2-4481-9aba-951733d4a9e4.png)
+
+WIWDD: Add coordinates to the map on the right - At this point you noticed that some maps are without the coordinates on the right map, well, this is the problem of ctrl+c and ctrl+v the map's impression layout; Change the colour scheme because it´s a geological map and earthy shades could've fitted better
+
+FF: The Paranapanema and Chapecó's formation are very similar, because this area - and basically half of my state - is covered with a basaltic flow.
+
+1.f. 
+![unidades hidroestratigráficas](https://user-images.githubusercontent.com/112784720/219955090-2b984bc4-12e6-4c38-bd39-5715d8838684.png)
+
+WIWDD: Add coordinates to the map on the right;
+
+FF: Yes, in this area we're above the Guarani's aquifer, but here the afflorant unity is the Serra Geral. You gotta dig a little more deep to get there.
+
+1. g. Wells registered on the brazilian informational system of underground water
 ![poços](https://user-images.githubusercontent.com/112784720/219955084-46786b00-b892-44e2-b2b5-298f3cdbbdde.png)
 
 WIWDD: Change the grid spacement, so the coordinates could've been more well centered; Use another colour for the points representing the wells, something like a baby blue with a black contour, so it would be more on the theme; Put the coordinates on the map on the right; Maybe the map on the right shouldn't even be there, I don't know, it's not really adding something up and it´s not the first map from the project.
 
 FF: The informational system where the wells data come from doesn't have all the wells from this area registered, because according to the locals there is another well between wells 5 and 6.
-1. a. Location map 
-![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
-WYWDD: Increase the grid spacement, so the map would be less polluted without all the coordinates numbers put, mainly on the maps on the left of the map's legend
-![superficiepotenciomaetrica](https://user-images.githubusercontent.com/112784720/219955089-0f23714d-6ba2-4511-83de-6462eae19dcf.png)
-![unidades hidroestratigráficas](https://user-images.githubusercontent.com/112784720/219955090-2b984bc4-12e6-4c38-bd39-5715d8838684.png)
-![uso e ocupacao](https://user-images.githubusercontent.com/112784720/219955092-a95ece0b-797e-43e5-baa7-845b1e932b28.png)
-![altimetria](https://user-images.githubusercontent.com/112784720/219955093-150ac794-bf0c-4605-b051-1ac060173176.png)
-![áreas de inflência](https://user-images.githubusercontent.com/112784720/219955095-9931297b-1dd9-4f21-858f-f3d013deb7e7.png)
-![florestas](https://user-images.githubusercontent.com/112784720/219955096-b6089948-f8c8-4909-a718-580d0102257b.png)
-![geologia](https://user-images.githubusercontent.com/112784720/219955097-6c509953-cde2-4481-9aba-951733d4a9e4.png)
-![hidrologia](https://user-images.githubusercontent.com/112784720/219955098-ebe5885e-223d-419a-bae8-bec7f456dec2.png)
 
+1.h
+![superficiepotenciomaetrica](https://user-images.githubusercontent.com/112784720/219955089-0f23714d-6ba2-4511-83de-6462eae19dcf.png)
+
+WIWDD: This is one of my favourites, but I really needed more wells data to interpolate better the equipotential lines. Should have tried different methods too, because I only did with the IDW, but could've worked with kriging; Remove the 'buffered' entry from the maps legend.
+
+FF: From the 6 wells in the area, only 4 presented static water level information.
+
+1.i.
+![uso e ocupacao](https://user-images.githubusercontent.com/112784720/219955092-a95ece0b-797e-43e5-baa7-845b1e932b28.png)
+
+WIWDD: Add coordinates to the map on the right; Cut the raster from use and soil occupation to fit the watershed area;
+
+FF: Brazil has its territory all classified according to the use and soil occupation, which is a work executed by Mapbiomas Brasil, and it's even got historical series.
+
+1.j.
+![florestas](https://user-images.githubusercontent.com/112784720/219955096-b6089948-f8c8-4909-a718-580d0102257b.png)
+
+WIWDD: Add coordinates to the map on the right; Center the main map;
+
+1.k.
 ![poços de monitoramento](https://user-images.githubusercontent.com/112784720/219955103-e9b28fe9-8863-4ee4-ad5a-e374f39008f5.png)
 
-
+WIWDD: Format the monitoring wells points to be better visualized on the map; Highlight/make bigger the flux lines, so it'd be more visible.
 
 
 
