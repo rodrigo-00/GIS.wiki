@@ -1,6 +1,36 @@
 Oh, hi, hello!
 ## Welcome to my GIS portfolio!
 
+->
+![poços](https://user-images.githubusercontent.com/112784720/219955084-46786b00-b892-44e2-b2b5-298f3cdbbdde.png)
+![superficiepotenciomaetrica](https://user-images.githubusercontent.com/112784720/219955089-0f23714d-6ba2-4511-83de-6462eae19dcf.png)
+![unidades hidroestratigráficas](https://user-images.githubusercontent.com/112784720/219955090-2b984bc4-12e6-4c38-bd39-5715d8838684.png)
+![uso e ocupacao](https://user-images.githubusercontent.com/112784720/219955092-a95ece0b-797e-43e5-baa7-845b1e932b28.png)
+![altimetria](https://user-images.githubusercontent.com/112784720/219955093-150ac794-bf0c-4605-b051-1ac060173176.png)
+![áreas de inflência](https://user-images.githubusercontent.com/112784720/219955095-9931297b-1dd9-4f21-858f-f3d013deb7e7.png)
+![florestas](https://user-images.githubusercontent.com/112784720/219955096-b6089948-f8c8-4909-a718-580d0102257b.png)
+![geologia](https://user-images.githubusercontent.com/112784720/219955097-6c509953-cde2-4481-9aba-951733d4a9e4.png)
+![hidrologia](https://user-images.githubusercontent.com/112784720/219955098-ebe5885e-223d-419a-bae8-bec7f456dec2.png)
+![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
+![poços de monitoramento](https://user-images.githubusercontent.com/112784720/219955103-e9b28fe9-8863-4ee4-ad5a-e374f39008f5.png)
+
+
+
+
+
+
+->
+![WhatsApp Image 2023-02-17 at 15 21 01 (1)](https://user-images.githubusercontent.com/112784720/219955023-f7af4c01-5e85-464b-b0c1-279ced558456.jpeg)
+![WhatsApp Image 2023-02-17 at 15 21 01](https://user-images.githubusercontent.com/112784720/219955050-37e6a94a-fdc7-4886-ad0e-d7e80b43dec3.jpeg)
+
+![localizacao](https://user-images.githubusercontent.com/112784720/219954898-b86d1824-7920-4ab6-8792-8b0f5d7ffd42.jpeg)
+![divisao da area](https://user-images.githubusercontent.com/112784720/219954944-3b95d7b6-c05e-40e1-829f-1eaaa8dc25db.jpeg)
+
+![hidrografia](https://user-images.githubusercontent.com/112784720/219954951-89a3f238-c82c-4d71-8a57-05a79753b289.jpeg)
+
+![WhatsApp Image 2023-02-17 at 15 21 01 (1)](https://user-images.githubusercontent.com/112784720/219954990-16a08d68-a8d5-41ee-a67a-5584e6dc8999.jpeg)
+erie historica mapbioomas](https://user-images.githubusercontent.com/112784720/219954978-89cde6b0-1f5e-4c94-bd2a-a9f60eb7ebb3.jpeg)
+
 -> Topography in Caçador municipality / Aug_21
 
 ![PLANIALTIMETRICO PNG](https://user-images.githubusercontent.com/112784720/212328099-ce23584c-f2e8-4c22-879b-904604a9023f.png)
