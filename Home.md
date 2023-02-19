@@ -1,10 +1,21 @@
 Oh, hi, hello!
 ## Welcome to my GIS portfolio!
 
+For better understanding:
+WIWDD stands for What I Would've Done Differently
+FF stands for fun fact
+
 ->                                    
- ### **1. Management of contaminated sites** ###
+ ### **1. Management of contaminated sites: a case study from a cemetery** ###
 1. a. Wells registered on the brazilian informational system of underground water
 ![poços](https://user-images.githubusercontent.com/112784720/219955084-46786b00-b892-44e2-b2b5-298f3cdbbdde.png)
+
+WIWDD: Change the grid spacement, so the coordinates could've been more well centered; Use another colour for the points representing the wells, something like a baby blue with a black contour, so it would be more on the theme; Put the coordinates on the map on the right; Maybe the map on the right shouldn't even be there, I don't know, it's not really adding something up and it´s not the first map from the project.
+
+FF: The informational system where the wells data come from doesn't have all the wells from this area registered, because according to the locals there is another well between wells 5 and 6.
+1. a. Location map 
+![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
+WYWDD: Increase the grid spacement, so the map would be less polluted without all the coordinates numbers put, mainly on the maps on the left of the map's legend
 ![superficiepotenciomaetrica](https://user-images.githubusercontent.com/112784720/219955089-0f23714d-6ba2-4511-83de-6462eae19dcf.png)
 ![unidades hidroestratigráficas](https://user-images.githubusercontent.com/112784720/219955090-2b984bc4-12e6-4c38-bd39-5715d8838684.png)
 ![uso e ocupacao](https://user-images.githubusercontent.com/112784720/219955092-a95ece0b-797e-43e5-baa7-845b1e932b28.png)
@@ -13,7 +24,7 @@ Oh, hi, hello!
 ![florestas](https://user-images.githubusercontent.com/112784720/219955096-b6089948-f8c8-4909-a718-580d0102257b.png)
 ![geologia](https://user-images.githubusercontent.com/112784720/219955097-6c509953-cde2-4481-9aba-951733d4a9e4.png)
 ![hidrologia](https://user-images.githubusercontent.com/112784720/219955098-ebe5885e-223d-419a-bae8-bec7f456dec2.png)
-![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
+
 ![poços de monitoramento](https://user-images.githubusercontent.com/112784720/219955103-e9b28fe9-8863-4ee4-ad5a-e374f39008f5.png)
 
 
