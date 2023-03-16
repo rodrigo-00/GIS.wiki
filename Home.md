@@ -1,4 +1,4 @@
-# Oh, hi, hello!
+## Oh, hi, hello!
 ## Welcome to my GIS portfolio!
 
 For better understanding:
@@ -8,7 +8,7 @@ WIWDD stands for What I Would've Done Differently
 FF stands for fun fact
 
                                 
- ### **1. Management of contaminated sites: a case study from a cemetery** ###
+ ### **1. Management of contaminated sites: a case study from a cemetery - February, 2023** ###
 
 1. a. Location map 
 ![localização](https://user-images.githubusercontent.com/112784720/219955100-eac14d82-fdc2-4735-a2a9-53f7187909ce.png)
@@ -81,7 +81,7 @@ WIWDD: Add coordinates to the map on the right; Center the main map;
 
 WIWDD: Format the monitoring wells points to be better visualized on the map; Highlight/make bigger the flux lines, so it'd be more visible.
 
- ### **2. Degraded Area Recovery Plan** ###
+ ### **2. Degraded Area Recovery Plan - December, 2022** ###
 
 2. a. Types of vegetation
 ![WhatsApp Image 2023-02-17 at 15 21 01 (1)](https://user-images.githubusercontent.com/112784720/219955023-f7af4c01-5e85-464b-b0c1-279ced558456.jpeg)
@@ -104,14 +104,14 @@ WIWDD: Change the colour from the hydrographic region where the area is located.
 
 FF: This is also one of my favourites, even though I'm not a huge fan of how pixelized the raster gets in such small areas.
 
-### **3. Landfill project** ###
+### **3. Landfill project - June, 2022** ###
 
-3. a. Topography in Caçador municipality / Aug_21
+3. a. Topography in Caçador municipality 
 ![PLANIALTIMETRICO PNG](https://user-images.githubusercontent.com/112784720/212328099-ce23584c-f2e8-4c22-879b-904604a9023f.png)
 
 WIWDD: Increase the space between level curves when extracting them from the DEM. 
 
-3. b. Caçador municpality's location map 
+3. b. Caçador municipality's location map 
 ![MAPA LOCALIZAÇÃO CAÇADOR PNG](https://user-images.githubusercontent.com/112784720/212327945-29207555-907b-4107-b4c3-267e29157114.png)
 
 WIWDD: Drawn two lines connecting the municipality limits to the map with the state map, so it would have somenthing like a zoom effect. Also one of my favourites.
@@ -131,25 +131,18 @@ WIWDD: Use a tool on QGIS to linearize the drainage network, so it wouldn't be p
 
 WIWDD: Same suggestion made on the last map. Also, change the location map to visualize better where the landfill is on the municipality, because bascially is the only map on this project where the location is shown .
 
-### **4. Landfill project** ###
--> Vegetated areas in Guatambú municipality / Aug_21
+### **4. Vegetation and road pavimentation types in a municipality - August, 2021** ###
 
+4. a. Vegetated areas in Guatambú municipality
 ![img29](https://user-images.githubusercontent.com/112784720/212326513-01dabac4-13eb-4b23-89b4-1fff7a813d8c.jpg)
 
--> Topography in Guatambú municipality / Aug_21
+WIWDD: Use the MapBiomas collection to quantify the vegetated areas, not just create polygons manually for every green formation.
 
+4. b. Topography in Guatambú municipality 
 ![img22](https://user-images.githubusercontent.com/112784720/212326318-aec7ed0b-e252-4e63-9cb2-70ec54d4e997.jpg)
 
--> Types of Road Surfaces / Aug_21
+4. c. Types of Road Surfaces 
+![img19](https://user-images.githubusercontent.com/112784720/212326102-717cbc0d-3053-4180-96bc-c935a6539f7f.jpg)
 
- ![img19](https://user-images.githubusercontent.com/112784720/212326102-717cbc0d-3053-4180-96bc-c935a6539f7f.jpg)
-
--> Central urban area (CUA) of Guatambú municipality / Aug_21
-
-![img16](https://user-images.githubusercontent.com/112784720/212325618-5138dd71-fb22-47d6-ba16-db1d111cfb24.jpg)
-
--> Population density / Aug_21
-
+### **5. Population density in Santa Catarina state - August, 2021** ###
 ![densidade demorafica municipal sc_page-0001](https://user-images.githubusercontent.com/112784720/212324144-c8fef18e-c22c-410b-8ab7-d9297e96f234.jpg)
-
-***
