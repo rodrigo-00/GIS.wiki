@@ -1,4 +1,4 @@
-Oh, hi, hello!
+# Oh, hi, hello!
 ## Welcome to my GIS portfolio!
 
 For better understanding:
@@ -7,7 +7,7 @@ WIWDD stands for What I Would've Done Differently
 
 FF stands for fun fact
 
-->                                    
+                                
  ### **1. Management of contaminated sites: a case study from a cemetery** ###
 
 1. a. Location map 
@@ -15,34 +15,35 @@ FF stands for fun fact
 
 WIWDD: Increase the grid spacement, so the map would be less polluted without all the coordinates numbers put, mainly on the maps on the left of the map's legend.
 
-1.b ![áreas de inflência](https://user-images.githubusercontent.com/112784720/219955095-9931297b-1dd9-4f21-858f-f3d013deb7e7.png)
+1. b. Areas of influence 
+![áreas de inflência](https://user-images.githubusercontent.com/112784720/219955095-9931297b-1dd9-4f21-858f-f3d013deb7e7.png)
 
 WIWDD: Change the compass rose format; Center the grid coordinates.
 
 FF: According to brazilian national environmental counsil, in the environmental impact assessment three areas should be considered: the directly affected, which corresponds to the own area of the enterprise, the directly influenced, which is usually considered as a circulus with a predefined radius - in this case = 200 meters - and the undirectly influenced, considered as the watershed where its installed.
 
-1.c. 
+1. c. Hydrography
 ![hidrologia](https://user-images.githubusercontent.com/112784720/219955098-ebe5885e-223d-419a-bae8-bec7f456dec2.png)
 
 WIWDD: Add coordinates to the map on the right; Change the colour of the watershed's polygon, maybe something like a blue or a green; Add a point in the watershed's exutory.
 
 FF: For this one I had to use some QGIS functions, as 'r.fill.dir' to fill the DEM voids, 'r.watershed' to extract the drainage direction's and the number of cells, 'r.water.outlet' to delimit the watershed, 'r.to.vect' to vectorize the basin, 'r.stream.extract' to extract the streams and the generalize command, with the snake algortihm, to smooth the water courses' drawing.
 
-1.d. 
+1. d. Level curves
 ![altimetria](https://user-images.githubusercontent.com/112784720/219955093-150ac794-bf0c-4605-b051-1ac060173176.png)
 
 WIWDD: Add coordinates to the map on the right;
 
 FF: Used the countour function, to extract the altitude from the DEM. 
 
-1.e.
+1. e. Geology
 ![geologia](https://user-images.githubusercontent.com/112784720/219955097-6c509953-cde2-4481-9aba-951733d4a9e4.png)
 
 WIWDD: Add coordinates to the map on the right - At this point you noticed that some maps are without the coordinates on the right map, well, this is the problem of ctrl+c and ctrl+v the map's impression layout; Change the colour scheme because it´s a geological map and earthy shades could've fitted better
 
 FF: The Paranapanema and Chapecó's formation are very similar, because this area - and basically half of my state - is covered with a basaltic flow.
 
-1.f. 
+1. f. Hydrogeology
 ![unidades hidroestratigráficas](https://user-images.githubusercontent.com/112784720/219955090-2b984bc4-12e6-4c38-bd39-5715d8838684.png)
 
 WIWDD: Add coordinates to the map on the right;
@@ -56,75 +57,81 @@ WIWDD: Change the grid spacement, so the coordinates could've been more well cen
 
 FF: The informational system where the wells data come from doesn't have all the wells from this area registered, because according to the locals there is another well between wells 5 and 6.
 
-1.h
+1. h. Hydraulic head and flow direction
 ![superficiepotenciomaetrica](https://user-images.githubusercontent.com/112784720/219955089-0f23714d-6ba2-4511-83de-6462eae19dcf.png)
 
 WIWDD: This is one of my favourites, but I really needed more wells data to interpolate better the equipotential lines. Should have tried different methods too, because I only did with the IDW, but could've worked with kriging; Remove the 'buffered' entry from the maps legend.
 
 FF: From the 6 wells in the area, only 4 presented static water level information.
 
-1.i.
+1. i. Land use and occupation
 ![uso e ocupacao](https://user-images.githubusercontent.com/112784720/219955092-a95ece0b-797e-43e5-baa7-845b1e932b28.png)
 
 WIWDD: Add coordinates to the map on the right; Cut the raster from use and soil occupation to fit the watershed area;
 
 FF: Brazil has its territory all classified according to the use and soil occupation, which is a work executed by Mapbiomas Brasil, and it's even got historical series.
 
-1.j.
+1. j. National forests in the area
 ![florestas](https://user-images.githubusercontent.com/112784720/219955096-b6089948-f8c8-4909-a718-580d0102257b.png)
 
 WIWDD: Add coordinates to the map on the right; Center the main map;
 
-1.k.
+1. k. Suggested monitoring wells
 ![poços de monitoramento](https://user-images.githubusercontent.com/112784720/219955103-e9b28fe9-8863-4ee4-ad5a-e374f39008f5.png)
 
 WIWDD: Format the monitoring wells points to be better visualized on the map; Highlight/make bigger the flux lines, so it'd be more visible.
 
+ ### **2. Degraded Area Recovery Plan** ###
 
-
-
-->
+2. a. Types of vegetation
 ![WhatsApp Image 2023-02-17 at 15 21 01 (1)](https://user-images.githubusercontent.com/112784720/219955023-f7af4c01-5e85-464b-b0c1-279ced558456.jpeg)
+
+WIWDD: Differentiate the colors between the forest formations.
+
+2.b Site division and deforestation demarkment
 ![WhatsApp Image 2023-02-17 at 15 21 01](https://user-images.githubusercontent.com/112784720/219955050-37e6a94a-fdc7-4886-ad0e-d7e80b43dec3.jpeg)
-
 ![localizacao](https://user-images.githubusercontent.com/112784720/219954898-b86d1824-7920-4ab6-8792-8b0f5d7ffd42.jpeg)
-![divisao da area](https://user-images.githubusercontent.com/112784720/219954944-3b95d7b6-c05e-40e1-829f-1eaaa8dc25db.jpeg)
 
+WYWDD: For these two maps, I should've done just one. If the transparency used to show the sattelite image of the second map were used in the first map, the location map, the site division and the deforestation demarkment could've been just one piece of information. Also, change the municipality colour on the map on the right, so it would be different from the neighboor's mincipalities.
+
+2. c. Hydrographic regions
 ![hidrografia](https://user-images.githubusercontent.com/112784720/219954951-89a3f238-c82c-4d71-8a57-05a79753b289.jpeg)
 
-![WhatsApp Image 2023-02-17 at 15 21 01 (1)](https://user-images.githubusercontent.com/112784720/219954990-16a08d68-a8d5-41ee-a67a-5584e6dc8999.jpeg)
-erie historica mapbioomas](https://user-images.githubusercontent.com/112784720/219954978-89cde6b0-1f5e-4c94-bd2a-a9f60eb7ebb3.jpeg)
+WIWDD: Change the colour from the hydrographic region where the area is located.
 
--> Topography in Caçador municipality / Aug_21
+2. d. Land use and occupattion
+![WhatsApp Image 2023-03-16 at 10 57 42](https://user-images.githubusercontent.com/112784720/225640240-7b301b7c-2276-483f-9d66-8a22398a431f.jpeg)
 
+FF: This is also one of my favourites, even though I'm not a huge fan of how pixelized the raster gets in such small areas.
+
+### **3. Landfill project** ###
+
+3. a. Topography in Caçador municipality / Aug_21
 ![PLANIALTIMETRICO PNG](https://user-images.githubusercontent.com/112784720/212328099-ce23584c-f2e8-4c22-879b-904604a9023f.png)
 
-Wat I'd ave done differently (WIWDD) = Would've increased te space between contour lines   
+WIWDD: Increase the space between level curves when extracting them from the DEM. 
 
--> Caçador municpality's location map 
-
+3. b. Caçador municpality's location map 
 ![MAPA LOCALIZAÇÃO CAÇADOR PNG](https://user-images.githubusercontent.com/112784720/212327945-29207555-907b-4107-b4c3-267e29157114.png)
 
-WIWDD = Would've drawn teo lines connectin te municipality limits to te map wit te state map, so it would ave somentin like a zoom effect. Would've also make te state map not in a square, but in a circle, to add sometin different on te layout  
+WIWDD: Drawn two lines connecting the municipality limits to the map with the state map, so it would have somenthing like a zoom effect. Also one of my favourites.
 
--> Caçador municipality's hydrograpy
-
+3. c. Caçador municipality's hydrograpy
 ![HIDRO PNG](https://user-images.githubusercontent.com/112784720/212327555-2a76785f-0ca3-4c22-ba3a-38afa06c9bd2.png)
 
-WIWDD = Sould've added satellite imaes of terrain
+WIWDD: Add satellite images.
 
--> Surface and groundwater monitoring wells in a landfill
-
+3. d. Surface and groundwater monitoring wells in a landfill
 ![pocosdemonitoramento](https://user-images.githubusercontent.com/112784720/212327317-95e00c2a-9a7e-48e9-b667-a5c08ad266e3.png)
 
-WIWDD = Sould've used a tool on QIS to linearize te drainae network, to not sow te pixels.
+WIWDD: Use a tool on QGIS to linearize the drainage network, so it wouldn't be pixelized.
 
--> Landfill location in Caçador municipality
-
+3. e. Landfill location in Caçador municipality
 ![localizacao aterro2](https://user-images.githubusercontent.com/112784720/212327090-5fb3b646-de77-4582-8022-940f93be7aaa.png)
 
-WIWDD = same suestion made on te last one. Also, cane te location map to visualzie better were te landfill is on te municipality, because bascially is tje only map on tis project were te location is sown  
+WIWDD: Same suggestion made on the last map. Also, change the location map to visualize better where the landfill is on the municipality, because bascially is the only map on this project where the location is shown .
 
+### **3. Landfill project** ###
 -> Vegetated areas in Guatambú municipality / Aug_21
 
 ![img29](https://user-images.githubusercontent.com/112784720/212326513-01dabac4-13eb-4b23-89b4-1fff7a813d8c.jpg)
