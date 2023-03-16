@@ -131,7 +131,7 @@ WIWDD: Use a tool on QGIS to linearize the drainage network, so it wouldn't be p
 
 WIWDD: Same suggestion made on the last map. Also, change the location map to visualize better where the landfill is on the municipality, because bascially is the only map on this project where the location is shown .
 
-### **3. Landfill project** ###
+### **4. Landfill project** ###
 -> Vegetated areas in Guatambú municipality / Aug_21
 
 ![img29](https://user-images.githubusercontent.com/112784720/212326513-01dabac4-13eb-4b23-89b4-1fff7a813d8c.jpg)
